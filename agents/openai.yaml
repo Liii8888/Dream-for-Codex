@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dream"
+  short_description: "Consolidate Codex memory notes."
+  default_prompt: "Use $dream to consolidate recent memory candidates and checkpoints."
